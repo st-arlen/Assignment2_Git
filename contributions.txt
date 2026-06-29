@@ -1,0 +1,4 @@
+- controlling local and remote 
+- commits (register changes)
+- push (upload to the cloud)
+- paralel work
